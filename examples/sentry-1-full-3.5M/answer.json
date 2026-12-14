@@ -1,0 +1,163 @@
+{
+  "capabilities": [
+    "Find the Sentry issue behind a spike and read the event with its stack trace, release and environment.",
+    "Find the commit in GitHub that introduced the error (by date window, path, or the release tag's compare), and read its diff.",
+    "Open a Linear issue with title, body (stack trace), team and priority.",
+    "Post a summary message to a Slack channel.",
+    "Optional: comment the ticket/Slack link back on the Sentry issue, and resolve it."
+  ],
+  "collisions": [
+    {
+      "resolution": "Keep them apart: nothing is shared. Register each server under its own name (sentry, github, linear, slack) and never flatten them into one tool namespace. Only the Slack surface is enumerated in its README, and every one of its tools is prefixed slack_.",
+      "server_ids": [
+        "S0000",
+        "S0200",
+        "S0120"
+      ],
+      "tool": "search_issues / get_issue"
+    },
+    {
+      "resolution": "Not in this set: only one Slack server is used. It is a reason not to add a second one (e.g. two servers from one family) just for one extra tool.",
+      "server_ids": [
+        "S0120"
+      ],
+      "tool": "slack_post_message / slack_get_channel_history"
+    }
+  ],
+  "env": [
+    {
+      "name": "SENTRY_AUTH_TOKEN",
+      "note": "Optional for the hosted endpoint; the CLI login can be used instead.",
+      "quote": "env: SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL",
+      "required": false,
+      "server_id": "S0000"
+    },
+    {
+      "name": "SENTRY_HOST",
+      "note": "Self-hosted Sentry only.",
+      "quote": "For self-hosted Sentry, set `SENTRY_HOST` / `SENTRY_URL`",
+      "required": false,
+      "server_id": "S0000"
+    },
+    {
+      "name": "SENTRY_URL",
+      "note": "Self-hosted Sentry only.",
+      "quote": "For self-hosted Sentry, set `SENTRY_HOST` / `SENTRY_URL`",
+      "required": false,
+      "server_id": "S0000"
+    },
+    {
+      "name": "GITHUB_PERSONAL_ACCESS_TOKEN",
+      "note": "Only if you do not use the OAuth login; the token takes precedence over OAuth.",
+      "quote": "by setting `GITHUB_PERSONAL_ACCESS_TOKEN` instead (it takes precedence over OAuth)",
+      "required": false,
+      "server_id": "S0200"
+    },
+    {
+      "name": "SLACK_BOT_TOKEN",
+      "note": "Bot token from your Slack app; the write tools need the chat:write scope.",
+      "quote": "The two write tools need the `chat:write` scope in token mode.",
+      "required": true,
+      "server_id": "S0120"
+    }
+  ],
+  "gaps": [
+    "No single server in the corpus spans Sentry, GitHub, Linear and Slack, so four servers is the floor for this task.",
+    "Three of the four READMEs do not enumerate their tool names, so coverage and collisions can only be confirmed by calling tools/list after connecting."
+  ],
+  "rejected": [
+    {
+      "capability": "read the Sentry event and its stack trace",
+      "reason": "A community rebuild: its README does document the event read, but it has neither Sentry's own maintenance nor the hosted endpoint, and its surface is a subset.",
+      "server_id": "S0096"
+    },
+    {
+      "capability": "find the causing commit on GitHub",
+      "reason": "Documented list_commits with since/until filters, but it is a gateway pack that injects ~30 meta-tools and needs a Pipeworx key for account tools.",
+      "server_id": "S0199"
+    },
+    {
+      "capability": "open the Linear ticket",
+      "reason": "OAuth sign-in and a documented create tool, but it is a metered hosted server with a 50-call free tier.",
+      "server_id": "S0088"
+    },
+    {
+      "capability": "post the Slack summary",
+      "reason": "A simple hosted send that auto-joins the channel, but it is a Pipeworx gateway pack (key needed for real Slack data).",
+      "server_id": "S0055"
+    }
+  ],
+  "selected": [
+    {
+      "covers": [
+        "Detect the spike and read the stack trace"
+      ],
+      "evidence": [
+        {
+          "quote": "MCP server for Sentry - error monitoring, issue tracking, and debugging for AI assistants",
+          "server_id": "S0000"
+        },
+        {
+          "quote": "remote streamable-http: https://mcp.sentry.dev/mcp",
+          "server_id": "S0000"
+        }
+      ],
+      "server_id": "S0000",
+      "tools": [],
+      "why": "The official Sentry server, with a hosted remote endpoint and a stdio package. Its README does not enumerate tool names, so the exact ids (issue search, event/stack-trace read) must be read from tools/list. Sentry's own server is the one that stays in step with the API."
+    },
+    {
+      "covers": [
+        "Find and read the commit"
+      ],
+      "evidence": [
+        {
+          "quote": "Repository Management: Browse and query code, search files, analyze commits, and understand project structure across any repository you have access to.",
+          "server_id": "S0200"
+        }
+      ],
+      "server_id": "S0200",
+      "tools": [],
+      "why": "GitHub's own server, with a remote endpoint and a Docker stdio image, covering repos, commits, PRs and code search. The README lists its toolsets rather than every tool id, so confirm the commit tools with tools/list."
+    },
+    {
+      "covers": [
+        "Open the ticket"
+      ],
+      "evidence": [
+        {
+          "quote": "Find and manage issues, projects, and documents in your Linear workspace.",
+          "server_id": "S0020"
+        },
+        {
+          "quote": "remote streamable-http: https://mcp.linear.app/mcp",
+          "server_id": "S0020"
+        }
+      ],
+      "server_id": "S0020",
+      "tools": [],
+      "why": "The official Linear server: remote, OAuth, nothing to install. Only its install block is in the corpus, so tool ids come from tools/list."
+    },
+    {
+      "covers": [
+        "Post the summary"
+      ],
+      "evidence": [
+        {
+          "quote": "MCP server for Slack \u2014 read/write messages, manage threads, and react to messages.",
+          "server_id": "S0120"
+        },
+        {
+          "quote": "Post a new message to a channel",
+          "server_id": "S0120"
+        }
+      ],
+      "server_id": "S0120",
+      "tools": [
+        "slack_post_message"
+      ],
+      "why": "The only Slack option whose README documents a plain post tool, with a bot token and no browser session. There is no official Slack server in the corpus."
+    }
+  ],
+  "summary": "Four servers, one per service: Sentry (S0000), GitHub (S0200), Linear (S0020) and Slack (S0120). No single server in the corpus covers Sentry, GitHub, Linear and Slack together, so four is the smallest set. Three of the four READMEs don't list tool names, so exact tool ids and any name collisions must be checked with tools/list after connecting."
+}

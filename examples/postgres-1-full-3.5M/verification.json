@@ -1,0 +1,289 @@
+{
+  "passed": 41,
+  "total": 41,
+  "readme_only_verified": 32,
+  "collisions_confirmed": 0,
+  "checks": [
+    {
+      "kind": "server exists",
+      "server_id": "S0037",
+      "value": "S0037",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0037",
+      "value": "SQL runs in read-only transactions by default, and writes opt in via a single env var.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0037",
+      "value": "`pg_query` runs user SQL in a `BEGIN READ ONLY` transaction, so postgres itself blocks ordinary writes",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0037",
+      "value": "large result sets are capped at `POSTGRES_MAX_ROWS` (default 1000) with a `truncated: true` flag",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0037",
+      "value": "A result over `POSTGRES_MAX_RESULT_BYTES` (default 16 MiB) fails, and a statement that outlives `statement_timeout` is terminated at `POSTGRES_QUERY_DEADLINE_MS",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0037",
+      "value": "`pg_explain` | `EXPLAIN` or `EXPLAIN ANALYZE` for a SQL statement.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0037",
+      "value": "`pg_top_queries` | Top N queries by total/mean execution time.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0037",
+      "value": "Connect with a least-privilege role: the role, not this server, is the security boundary.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0037",
+      "value": "GRANT pg_read_all_data TO mcp_reader;",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0037",
+      "value": "pg_query",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0037",
+      "value": "pg_readonly",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0037",
+      "value": "pg_explain",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0037",
+      "value": "pg_top_queries",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0037",
+      "value": "pg_health",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0642",
+      "value": "S0642",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0642",
+      "value": "Filesystem MCP server with folder allow-list, tamper-evident audit log, dry-run writes and undo.",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0642",
+      "value": "A small JSON file (or two environment variables) lists the root folders, each `ro` (read-only) or `rw` (read-write)",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0642",
+      "value": "`write_file` | Writes a file in a `rw` root. `dryRun: true` shows what would happen without writing.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0642",
+      "value": "the audit log is written to `.fs-sandbox/audit.jsonl` inside the writable folder.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0642",
+      "value": "write_file",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0642",
+      "value": "read_file",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0642",
+      "value": "list_dir",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0642",
+      "value": "undo_last_write",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0037",
+      "value": "DATABASE_URL",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0037",
+      "value": "\"DATABASE_URL\": \"postgres://user:password@host:5432/dbname\"",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0642",
+      "value": "FS_SANDBOX_RW_DIR",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0642",
+      "value": "| `FS_SANDBOX_RW_DIR` | yes (unless a policy file is used) | The writable folder. |",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0037",
+      "value": "POSTGRES_MAX_ROWS",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0037",
+      "value": "large result sets are capped at `POSTGRES_MAX_ROWS` (default 1000) with a `truncated: true` flag",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0037",
+      "value": "POSTGRES_QUERY_DEADLINE_MS",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0037",
+      "value": "A result over `POSTGRES_MAX_RESULT_BYTES` (default 16 MiB) fails, and a statement that outlives `statement_timeout` is terminated at `POSTGRES_QUERY_DEADLINE_MS",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0037",
+      "value": "POSTGRES_MAX_RESULT_BYTES",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0037",
+      "value": "A result over `POSTGRES_MAX_RESULT_BYTES` (default 16 MiB) fails",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0642",
+      "value": "FS_SANDBOX_RO_DIR",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0642",
+      "value": "\"FS_SANDBOX_RO_DIR\": \"/path/to/docs\"",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "collision tool named",
+      "server_id": "S0007",
+      "value": "query",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "collision tool named",
+      "server_id": "S0487",
+      "value": "write_file",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0007",
+      "value": "S0007",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0045",
+      "value": "S0045",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0003",
+      "value": "S0003",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0487",
+      "value": "S0487",
+      "ok": true
+    }
+  ]
+}

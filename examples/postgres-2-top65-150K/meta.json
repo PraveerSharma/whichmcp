@@ -1,0 +1,33 @@
+{
+  "mode": "savant-top-65",
+  "servers": 65,
+  "with_readme": 56,
+  "est_tokens": 149963,
+  "registry_servers": 90032,
+  "bm25_matches": 31732,
+  "budget": 150000,
+  "prompt_tokens": 156154,
+  "seconds": 103.9,
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 7280,
+    "prompt_tokens": 156154,
+    "total_tokens": 163434,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 5852,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 154624,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "ttft": 82.71034383773804,
+  "task": "Give my coding agent safe access to our production Postgres: strictly read-only, with a row limit and a query timeout, able to run EXPLAIN on slow queries, plus write the findings to a local markdown file in one folder only."
+}

@@ -1,0 +1,273 @@
+{
+  "passed": 27,
+  "total": 41,
+  "readme_only_verified": 15,
+  "collisions_confirmed": 0,
+  "checks": [
+    {
+      "kind": "server exists",
+      "server_id": "S0000",
+      "value": "S0000",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0000",
+      "value": "Works with sentry.io and self-hosted Sentry.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0000",
+      "value": "Requires Node.js 22.15 or later.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0000",
+      "value": "install: npm:@sentry/mcp-server (stdio) env: SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL; remote streamable-http: https://mcp.sentry.dev/mcp",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0000",
+      "value": "search_issues / event detail tools (not named in its corpus README; see caveat)",
+      "ok": false
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0200",
+      "value": "S0200",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0200",
+      "value": "The GitHub MCP Server connects AI tools directly to GitHub's platform.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0200",
+      "value": "github-mcp-server --tools get_file_contents,issue_read,create_pull_request",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0200",
+      "value": "repos toolset (commits, file contents, code search)",
+      "ok": false
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0200",
+      "value": "pull_requests",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0020",
+      "value": "S0020",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0020",
+      "value": "Find and manage issues, projects, and documents in your Linear workspace.",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0020",
+      "value": "remote streamable-http: https://mcp.linear.app/mcp; remote streamable-http: https://mcp.linear.app/mcp/readonly",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0020",
+      "value": "issues, projects, documents (per description)",
+      "ok": false
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0077",
+      "value": "S0077",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0077",
+      "value": "84 tools in 14 toolsets, all implemented locally against the Slack Web API. Nothing needs Slack's hosted MCP server.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0077",
+      "value": "SLACK_MCP_TOOLSETS=messages,reading,search exposes only those toolsets",
+      "ok": false
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0077",
+      "value": "Your workspace may require an admin to approve the app.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0077",
+      "value": "slack_send_message",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0077",
+      "value": "slack_read_channel",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0077",
+      "value": "slack_search_messages",
+      "ok": false
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0000",
+      "value": "SENTRY_AUTH_TOKEN",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0000",
+      "value": "\"SENTRY_AUTH_TOKEN\": \"sntryu_...\"",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0000",
+      "value": "SENTRY_HOST / SENTRY_URL (optional, self-hosted)",
+      "ok": false
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0000",
+      "value": "For self-hosted Sentry, set\n  `SENTRY_HOST` / `SENTRY_URL` (with",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0200",
+      "value": "GITHUB_PERSONAL_ACCESS_TOKEN",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0200",
+      "value": "\"GITHUB_PERSONAL_ACCESS_TOKEN\": \"${input:github_token}\"",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0200",
+      "value": "GITHUB_TOOLSETS (optional: trim the tool surface)",
+      "ok": false
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0200",
+      "value": "GITHUB_TOOLSETS=\"repos,issues,pull_requests,actions,code_security\" ./github-mcp-server",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0077",
+      "value": "SLACK_MCP_TOKEN (optional: xoxp user token instead of OAuth login)",
+      "ok": false
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0077",
+      "value": "If you already have a user token (xoxp-...), skip the login and set SLACK_MCP_TOKEN in the client config instead.",
+      "ok": false
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0077",
+      "value": "SLACK_MCP_WRITE_CHANNELS (recommended: channels the agent may post in)",
+      "ok": false
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0077",
+      "value": "\"SLACK_MCP_WRITE_CHANNELS\": \"C0123456789\"",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "collision tool named",
+      "server_id": "S0000",
+      "value": "issue_read / get_issue family (only names documented in the corpus: S0200 `issue_read`; S0096 and S0064 `get_issue`)",
+      "ok": false
+    },
+    {
+      "kind": "collision tool named",
+      "server_id": "S0200",
+      "value": "issue_read / get_issue family (only names documented in the corpus: S0200 `issue_read`; S0096 and S0064 `get_issue`)",
+      "ok": false
+    },
+    {
+      "kind": "collision tool named",
+      "server_id": "S0020",
+      "value": "issue_read / get_issue family (only names documented in the corpus: S0200 `issue_read`; S0096 and S0064 `get_issue`)",
+      "ok": false
+    },
+    {
+      "kind": "collision tool named",
+      "server_id": "S0077",
+      "value": "issue_read / get_issue family (only names documented in the corpus: S0200 `issue_read`; S0096 and S0064 `get_issue`)",
+      "ok": false
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0096",
+      "value": "S0096",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0544",
+      "value": "S0544",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0064",
+      "value": "S0064",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0079",
+      "value": "S0079",
+      "ok": true
+    }
+  ]
+}

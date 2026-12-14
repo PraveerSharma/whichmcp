@@ -1,0 +1,468 @@
+{
+  "clusters": [
+    {
+      "best": "S0014",
+      "capability": "Read-only Postgres for production",
+      "server_ids": [
+        "S0014",
+        "S0062",
+        "S0080",
+        "S0087",
+        "S0191",
+        "S0207",
+        "S0247",
+        "S0279",
+        "S0281",
+        "S0299",
+        "S0330",
+        "S0381"
+      ],
+      "verdict": "Best pick: S0014, the only one whose read-only claim rests on parsed SQL plus a role that cannot write; the rest are read-only by transaction or by login."
+    },
+    {
+      "best": "S0128",
+      "capability": "Postgres DBA and ops diagnostics",
+      "server_ids": [
+        "S0090",
+        "S0122",
+        "S0128",
+        "S0190",
+        "S0255",
+        "S0330",
+        "S0381",
+        "S0443"
+      ],
+      "verdict": "Best pick for production ops: S0128 (35 tools, audit plus undo); for breadth of health checks, S0190 (38 tools)."
+    },
+    {
+      "best": "S0102",
+      "capability": "Everyday Postgres access for a coding agent",
+      "server_ids": [
+        "S0013",
+        "S0015",
+        "S0102",
+        "S0126",
+        "S0160",
+        "S0161",
+        "S0189",
+        "S0281",
+        "S0299"
+      ],
+      "verdict": "Best pick: S0102, read-only by default with a schema knowledge graph and per-tool opt-in; S0161/S0189 have the largest surface but the same author and the same tool count."
+    },
+    {
+      "best": "S0391",
+      "capability": "Universal multi-database gateways",
+      "server_ids": [
+        "S0007",
+        "S0184",
+        "S0322",
+        "S0364",
+        "S0391",
+        "S0393",
+        "S0397",
+        "S0473",
+        "S0476",
+        "S0548",
+        "S0552",
+        "S0649",
+        "S0682"
+      ],
+      "verdict": "Best pick: S0391, the smallest tool schema (two tools by default) with the widest engine list; S0184 is the one to pick when you need air-gapped packaging."
+    },
+    {
+      "best": "S0048",
+      "capability": "Governed writes and human approval",
+      "server_ids": [
+        "S0048",
+        "S0050",
+        "S0061",
+        "S0083",
+        "S0224",
+        "S0232",
+        "S0254",
+        "S0587",
+        "S0638",
+        "S0695"
+      ],
+      "verdict": "Best pick: S0048 for one-command undo of applied writes; S0050 if you need foreign-key cascades recorded and undone."
+    },
+    {
+      "best": "S0043",
+      "capability": "Static SQL safety, guardrails and firewalls",
+      "server_ids": [
+        "S0038",
+        "S0041",
+        "S0043",
+        "S0131",
+        "S0151",
+        "S0475",
+        "S0542",
+        "S0587",
+        "S0648",
+        "S0652",
+        "S0687",
+        "S0688",
+        "S0690",
+        "S0691"
+      ],
+      "verdict": "Best pick: S0043, AST-based and benchmarked against a keyword blocklist; S0038 is the complement for auditing accounts rather than queries."
+    },
+    {
+      "best": "S0151",
+      "capability": "Offline SQL analysis: lint, format, migration review",
+      "server_ids": [
+        "S0012",
+        "S0021",
+        "S0141",
+        "S0142",
+        "S0151",
+        "S0475",
+        "S0480",
+        "S0530",
+        "S0546",
+        "S0671"
+      ],
+      "verdict": "Best pick: S0151 for Postgres migration and EXPLAIN review, S0021 for pure formatting; neither needs a database."
+    },
+    {
+      "best": "S0179",
+      "capability": "Schema, metadata and semantic context",
+      "server_ids": [
+        "S0044",
+        "S0057",
+        "S0152",
+        "S0179",
+        "S0418",
+        "S0461",
+        "S0568",
+        "S0580",
+        "S0646",
+        "S0666",
+        "S0777",
+        "S0876"
+      ],
+      "verdict": "Best pick for live schemas: S0179 (retrieval instead of dumping), for offline prints: S0152, for team naming standards: S0461."
+    },
+    {
+      "best": "S0406",
+      "capability": "Supabase and managed Postgres",
+      "server_ids": [
+        "S0006",
+        "S0059",
+        "S0187",
+        "S0251",
+        "S0267",
+        "S0304",
+        "S0343",
+        "S0406",
+        "S0623",
+        "S0746",
+        "S0795",
+        "S0804",
+        "S0875",
+        "S0897",
+        "S0913"
+      ],
+      "verdict": "Best pick for RLS review: S0406; for database lifecycle: S0267 (Neon) or S0623 (PlanetScale)."
+    },
+    {
+      "best": "S0200",
+      "capability": "SQL Server",
+      "server_ids": [
+        "S0093",
+        "S0100",
+        "S0113",
+        "S0114",
+        "S0115",
+        "S0143",
+        "S0144",
+        "S0146",
+        "S0150",
+        "S0156",
+        "S0164",
+        "S0199",
+        "S0200",
+        "S0202",
+        "S0395",
+        "S0398",
+        "S0480",
+        "S0550",
+        "S0552",
+        "S0685"
+      ],
+      "verdict": "Best pick: S0200 for read-only DBA work, S0144 when you administer dozens of instances from one config."
+    },
+    {
+      "best": "S0225",
+      "capability": "Agent memory backed by Postgres",
+      "server_ids": [
+        "S0016",
+        "S0206",
+        "S0221",
+        "S0225",
+        "S0230",
+        "S0256",
+        "S0258",
+        "S0259",
+        "S0298",
+        "S0300",
+        "S0305",
+        "S0332",
+        "S0333",
+        "S0353",
+        "S0516",
+        "S0531",
+        "S0603",
+        "S0639",
+        "S0640",
+        "S0650",
+        "S0749",
+        "S0763"
+      ],
+      "verdict": "Best pick: S0225 if you want git-style branches and merges in your own Postgres; S0258 if you want strict per-workspace schema isolation."
+    },
+    {
+      "best": "S0218",
+      "capability": "Files and spreadsheets as SQL",
+      "server_ids": [
+        "S0218",
+        "S0469",
+        "S0558",
+        "S0572",
+        "S0573",
+        "S0582",
+        "S0711",
+        "S0713",
+        "S0715"
+      ],
+      "verdict": "Best pick: S0218 for a full DuckDB engine over files, S0572 for a bare folder of CSV/Parquet/JSON."
+    },
+    {
+      "best": "S0137",
+      "capability": "Text-to-SQL and natural-language answers",
+      "server_ids": [
+        "S0028",
+        "S0047",
+        "S0089",
+        "S0098",
+        "S0099",
+        "S0124",
+        "S0137",
+        "S0580",
+        "S0738",
+        "S0779",
+        "S0780",
+        "S0890",
+        "S0899"
+      ],
+      "verdict": "Best pick: S0137, deterministic SQL from a structured filter with no LLM in the builder; S0580 is the best schema-selection front end for any text-to-SQL agent."
+    },
+    {
+      "best": "S0438",
+      "capability": "Vector and embedding stores",
+      "server_ids": [
+        "S0033",
+        "S0291",
+        "S0328",
+        "S0370",
+        "S0438",
+        "S0528",
+        "S0535",
+        "S0642",
+        "S0860"
+      ],
+      "verdict": "Best pick: S0438 when the store is remote over HTTP, S0642 when everything must stay on one machine."
+    }
+  ],
+  "collisions": [
+    {
+      "evidence": [
+        {
+          "quote": "| `query` | `sql` (string, required) \u2014 one read-only SQL statement |",
+          "server_id": "S0019"
+        },
+        {
+          "quote": "| `query` | Runs one read-only statement: `SELECT`, `WITH ... SELECT`, `EXPLAIN`, or `SHOW`. |",
+          "server_id": "S0062"
+        },
+        {
+          "quote": "Run a read-only SQL query against the currently connected database",
+          "server_id": "S0024"
+        }
+      ],
+      "tool": "query"
+    },
+    {
+      "evidence": [
+        {
+          "quote": "Lists readable tables with descriptions",
+          "server_id": "S0062"
+        },
+        {
+          "quote": "List all available tables in the database",
+          "server_id": "S0836"
+        }
+      ],
+      "tool": "list_tables"
+    },
+    {
+      "evidence": [
+        {
+          "quote": "Get detailed schema information for a specific table",
+          "server_id": "S0836"
+        },
+        {
+          "quote": "| `describe_table` | Read columns and constraints |",
+          "server_id": "S0194"
+        },
+        {
+          "quote": "one table's columns, primary key, unique and foreign keys, the tables that reference it, and its indexes",
+          "server_id": "S0078"
+        }
+      ],
+      "tool": "describe_table"
+    },
+    {
+      "evidence": [
+        {
+          "quote": "Every package exposes the same minimal two-tool surface, `execute_sql` and `search_objects`",
+          "server_id": "S0034"
+        },
+        {
+          "quote": "Execute SQL queries with transaction support and safety controls",
+          "server_id": "S0391"
+        }
+      ],
+      "tool": "execute_sql"
+    },
+    {
+      "evidence": [
+        {
+          "quote": "Every package exposes the same minimal two-tool surface, `execute_sql` and `search_objects`",
+          "server_id": "S0034"
+        },
+        {
+          "quote": "Search and explore database schemas, tables, columns, indexes, and procedures with progressive disclosure",
+          "server_id": "S0391"
+        }
+      ],
+      "tool": "search_objects"
+    },
+    {
+      "evidence": [
+        {
+          "quote": "| `read_query` | Execute `SELECT` queries. **Input:** `query` (string). |",
+          "server_id": "S0334"
+        },
+        {
+          "quote": "Execute a SELECT query on the database with built-in safety validations",
+          "server_id": "S0836"
+        }
+      ],
+      "tool": "read_query"
+    }
+  ],
+  "duplicates": [
+    {
+      "note": "One project, two registry entries. S0161's title says 63 tools while its body says 278, so the two entries also disagree with themselves.",
+      "server_ids": [
+        "S0161",
+        "S0189"
+      ]
+    },
+    {
+      "note": "Same author, same README text, two package ids (postgres-steward-mcp and postgres-dba-mcp).",
+      "server_ids": [
+        "S0090",
+        "S0122"
+      ]
+    },
+    {
+      "note": "Same repo, two registry names.",
+      "server_ids": [
+        "S0569",
+        "S0633"
+      ]
+    },
+    {
+      "note": "S0463 is the old name of S0462; its README is the toolsmelt README.",
+      "server_ids": [
+        "S0462",
+        "S0463"
+      ]
+    },
+    {
+      "note": "Same CLI, two entries.",
+      "server_ids": [
+        "S0645",
+        "S0696"
+      ]
+    },
+    {
+      "note": "Same npm package and README under two registry namespaces.",
+      "server_ids": [
+        "S0528",
+        "S0535"
+      ]
+    },
+    {
+      "note": "Same npm package and README under two registry namespaces.",
+      "server_ids": [
+        "S0648",
+        "S0652"
+      ]
+    },
+    {
+      "note": "Identical description text, two package names.",
+      "server_ids": [
+        "S0730",
+        "S0748"
+      ]
+    },
+    {
+      "note": "S0853 declares itself moved to S0862's namespace.",
+      "server_ids": [
+        "S0853",
+        "S0862"
+      ]
+    },
+    {
+      "note": "Same product under two names: identical env shape (SQL_PREVIEW_* vs GRAIN_*), same npm/stdio install.",
+      "server_ids": [
+        "S0004",
+        "S0011"
+      ]
+    },
+    {
+      "note": "S0393 is an explicit fork of S0391.",
+      "server_ids": [
+        "S0391",
+        "S0393"
+      ]
+    },
+    {
+      "note": "Four wrappers of the same TMDB API; S0176 and S0324 both install a package named tmdb-mcp-server.",
+      "server_ids": [
+        "S0176",
+        "S0324",
+        "S0510",
+        "S0529"
+      ]
+    },
+    {
+      "note": "Same job (live Shopify store search), and the two entries claim very different store counts (2.6M+ vs 70,000+).",
+      "server_ids": [
+        "S0401",
+        "S0923"
+      ]
+    }
+  ],
+  "gaps": [
+    "Time-series engines: the only one I read is S0683 (QuestDB). No InfluxDB, TimescaleDB or Prometheus-as-SQL server appears in the blocks I read.",
+    "Exact query cost for Postgres: S0574 labels its own Postgres estimate \"heuristic\" in its engine table, while BigQuery gets a dry run, so Postgres users still cannot price a query before running it.",
+    "Db2 and Informix depth: S0714 (Db2 for i over ODBC/JT400) is the only dedicated Db2 server I read; the rest reach Db2 only through a universal gateway such as S0184.",
+    "Cross-engine joins with real pushdown and a correctness story: S0188 and S0184 offer federated reads, but most servers are one engine per process.",
+    "Postgres logical replication / CDC as a first-class MCP surface: what I read is migration tooling (S0188, S0417), not a consumer an agent can query."
+  ]
+}

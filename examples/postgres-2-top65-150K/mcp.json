@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "postgres-mcp-safe": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "postgres-mcp-safe@0.1.3"
+      ],
+      "env": {
+        "DATABASE_URL": "<DATABASE_URL>"
+      }
+    }
+  },
+  "_notes": [
+    "io.github.yarenty/emperor-folder: no package or remote in the registry; see https://github.com/yarenty/emperor-folder"
+  ]
+}

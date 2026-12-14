@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "sentry-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@sentry/mcp-server@4.8.0"
+      ],
+      "env": {
+        "SENTRY_AUTH_TOKEN": "<SENTRY_AUTH_TOKEN>"
+      }
+    },
+    "github-mcp-server": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "GITHUB_PERSONAL_ACCESS_TOKEN",
+        "ghcr.io/github/github-mcp-server:2.3.0"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "<GITHUB_PERSONAL_ACCESS_TOKEN>"
+      }
+    },
+    "linear": {
+      "type": "http",
+      "url": "https://mcp.linear.app/mcp"
+    },
+    "slack-mcp": {
+      "command": "uvx",
+      "args": [
+        "slack-user-mcp"
+      ]
+    }
+  },
+  "_notes": []
+}

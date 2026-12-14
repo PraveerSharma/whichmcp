@@ -1,0 +1,1398 @@
+{
+  "passed": 232,
+  "total": 232,
+  "checks": [
+    {
+      "kind": "server exists",
+      "server_id": "S0014",
+      "value": "S0014",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0062",
+      "value": "S0062",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0080",
+      "value": "S0080",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0087",
+      "value": "S0087",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0191",
+      "value": "S0191",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0207",
+      "value": "S0207",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0247",
+      "value": "S0247",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0279",
+      "value": "S0279",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0281",
+      "value": "S0281",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0299",
+      "value": "S0299",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0330",
+      "value": "S0330",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0381",
+      "value": "S0381",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0014",
+      "value": "S0014",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0090",
+      "value": "S0090",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0122",
+      "value": "S0122",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0128",
+      "value": "S0128",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0190",
+      "value": "S0190",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0255",
+      "value": "S0255",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0330",
+      "value": "S0330",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0381",
+      "value": "S0381",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0443",
+      "value": "S0443",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0128",
+      "value": "S0128",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0013",
+      "value": "S0013",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0015",
+      "value": "S0015",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0102",
+      "value": "S0102",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0126",
+      "value": "S0126",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0160",
+      "value": "S0160",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0161",
+      "value": "S0161",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0189",
+      "value": "S0189",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0281",
+      "value": "S0281",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0299",
+      "value": "S0299",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0102",
+      "value": "S0102",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0007",
+      "value": "S0007",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0184",
+      "value": "S0184",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0322",
+      "value": "S0322",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0364",
+      "value": "S0364",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0391",
+      "value": "S0391",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0393",
+      "value": "S0393",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0397",
+      "value": "S0397",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0473",
+      "value": "S0473",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0476",
+      "value": "S0476",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0548",
+      "value": "S0548",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0552",
+      "value": "S0552",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0649",
+      "value": "S0649",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0682",
+      "value": "S0682",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0391",
+      "value": "S0391",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0048",
+      "value": "S0048",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0050",
+      "value": "S0050",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0061",
+      "value": "S0061",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0083",
+      "value": "S0083",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0224",
+      "value": "S0224",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0232",
+      "value": "S0232",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0254",
+      "value": "S0254",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0587",
+      "value": "S0587",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0638",
+      "value": "S0638",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0695",
+      "value": "S0695",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0048",
+      "value": "S0048",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0038",
+      "value": "S0038",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0041",
+      "value": "S0041",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0043",
+      "value": "S0043",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0131",
+      "value": "S0131",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0151",
+      "value": "S0151",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0475",
+      "value": "S0475",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0542",
+      "value": "S0542",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0587",
+      "value": "S0587",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0648",
+      "value": "S0648",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0652",
+      "value": "S0652",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0687",
+      "value": "S0687",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0688",
+      "value": "S0688",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0690",
+      "value": "S0690",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0691",
+      "value": "S0691",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0043",
+      "value": "S0043",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0012",
+      "value": "S0012",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0021",
+      "value": "S0021",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0141",
+      "value": "S0141",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0142",
+      "value": "S0142",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0151",
+      "value": "S0151",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0475",
+      "value": "S0475",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0480",
+      "value": "S0480",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0530",
+      "value": "S0530",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0546",
+      "value": "S0546",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0671",
+      "value": "S0671",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0151",
+      "value": "S0151",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0044",
+      "value": "S0044",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0057",
+      "value": "S0057",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0152",
+      "value": "S0152",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0179",
+      "value": "S0179",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0418",
+      "value": "S0418",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0461",
+      "value": "S0461",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0568",
+      "value": "S0568",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0580",
+      "value": "S0580",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0646",
+      "value": "S0646",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0666",
+      "value": "S0666",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0777",
+      "value": "S0777",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0876",
+      "value": "S0876",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0179",
+      "value": "S0179",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0006",
+      "value": "S0006",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0059",
+      "value": "S0059",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0187",
+      "value": "S0187",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0251",
+      "value": "S0251",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0267",
+      "value": "S0267",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0304",
+      "value": "S0304",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0343",
+      "value": "S0343",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0406",
+      "value": "S0406",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0623",
+      "value": "S0623",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0746",
+      "value": "S0746",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0795",
+      "value": "S0795",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0804",
+      "value": "S0804",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0875",
+      "value": "S0875",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0897",
+      "value": "S0897",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0913",
+      "value": "S0913",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0406",
+      "value": "S0406",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0093",
+      "value": "S0093",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0100",
+      "value": "S0100",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0113",
+      "value": "S0113",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0114",
+      "value": "S0114",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0115",
+      "value": "S0115",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0143",
+      "value": "S0143",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0144",
+      "value": "S0144",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0146",
+      "value": "S0146",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0150",
+      "value": "S0150",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0156",
+      "value": "S0156",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0164",
+      "value": "S0164",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0199",
+      "value": "S0199",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0200",
+      "value": "S0200",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0202",
+      "value": "S0202",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0395",
+      "value": "S0395",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0398",
+      "value": "S0398",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0480",
+      "value": "S0480",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0550",
+      "value": "S0550",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0552",
+      "value": "S0552",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0685",
+      "value": "S0685",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0200",
+      "value": "S0200",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0016",
+      "value": "S0016",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0206",
+      "value": "S0206",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0221",
+      "value": "S0221",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0225",
+      "value": "S0225",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0230",
+      "value": "S0230",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0256",
+      "value": "S0256",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0258",
+      "value": "S0258",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0259",
+      "value": "S0259",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0298",
+      "value": "S0298",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0300",
+      "value": "S0300",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0305",
+      "value": "S0305",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0332",
+      "value": "S0332",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0333",
+      "value": "S0333",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0353",
+      "value": "S0353",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0516",
+      "value": "S0516",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0531",
+      "value": "S0531",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0603",
+      "value": "S0603",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0639",
+      "value": "S0639",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0640",
+      "value": "S0640",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0650",
+      "value": "S0650",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0749",
+      "value": "S0749",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0763",
+      "value": "S0763",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0225",
+      "value": "S0225",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0218",
+      "value": "S0218",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0469",
+      "value": "S0469",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0558",
+      "value": "S0558",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0572",
+      "value": "S0572",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0573",
+      "value": "S0573",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0582",
+      "value": "S0582",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0711",
+      "value": "S0711",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0713",
+      "value": "S0713",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0715",
+      "value": "S0715",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0218",
+      "value": "S0218",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0028",
+      "value": "S0028",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0047",
+      "value": "S0047",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0089",
+      "value": "S0089",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0098",
+      "value": "S0098",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0099",
+      "value": "S0099",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0124",
+      "value": "S0124",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0137",
+      "value": "S0137",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0580",
+      "value": "S0580",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0738",
+      "value": "S0738",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0779",
+      "value": "S0779",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0780",
+      "value": "S0780",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0890",
+      "value": "S0890",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0899",
+      "value": "S0899",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0137",
+      "value": "S0137",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0033",
+      "value": "S0033",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0291",
+      "value": "S0291",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0328",
+      "value": "S0328",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0370",
+      "value": "S0370",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0438",
+      "value": "S0438",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0528",
+      "value": "S0528",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0535",
+      "value": "S0535",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0642",
+      "value": "S0642",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0860",
+      "value": "S0860",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0438",
+      "value": "S0438",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0161",
+      "value": "S0161",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0189",
+      "value": "S0189",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0090",
+      "value": "S0090",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0122",
+      "value": "S0122",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0569",
+      "value": "S0569",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0633",
+      "value": "S0633",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0462",
+      "value": "S0462",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0463",
+      "value": "S0463",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0645",
+      "value": "S0645",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0696",
+      "value": "S0696",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0528",
+      "value": "S0528",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0535",
+      "value": "S0535",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0648",
+      "value": "S0648",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0652",
+      "value": "S0652",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0730",
+      "value": "S0730",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0748",
+      "value": "S0748",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0853",
+      "value": "S0853",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0862",
+      "value": "S0862",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0004",
+      "value": "S0004",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0011",
+      "value": "S0011",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0391",
+      "value": "S0391",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0393",
+      "value": "S0393",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0176",
+      "value": "S0176",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0324",
+      "value": "S0324",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0510",
+      "value": "S0510",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0529",
+      "value": "S0529",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0401",
+      "value": "S0401",
+      "ok": true
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0923",
+      "value": "S0923",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0019",
+      "value": "| `query` | `sql` (string, required) \u2014 one read-only SQL statement |",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0062",
+      "value": "| `query` | Runs one read-only statement: `SELECT`, `WITH ... SELECT`, `EXPLAIN`, or `SHOW`. |",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0024",
+      "value": "Run a read-only SQL query against the currently connected database",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0062",
+      "value": "Lists readable tables with descriptions",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0836",
+      "value": "List all available tables in the database",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0836",
+      "value": "Get detailed schema information for a specific table",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0194",
+      "value": "| `describe_table` | Read columns and constraints |",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0078",
+      "value": "one table's columns, primary key, unique and foreign keys, the tables that reference it, and its indexes",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0034",
+      "value": "Every package exposes the same minimal two-tool surface, `execute_sql` and `search_objects`",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0391",
+      "value": "Execute SQL queries with transaction support and safety controls",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0034",
+      "value": "Every package exposes the same minimal two-tool surface, `execute_sql` and `search_objects`",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0391",
+      "value": "Search and explore database schemas, tables, columns, indexes, and procedures with progressive disclosure",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0334",
+      "value": "| `read_query` | Execute `SELECT` queries. **Input:** `query` (string). |",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0836",
+      "value": "Execute a SELECT query on the database with built-in safety validations",
+      "ok": true
+    }
+  ]
+}

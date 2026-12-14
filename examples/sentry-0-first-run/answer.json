@@ -1,0 +1,169 @@
+{
+  "capabilities": [
+    "sentry_spike_and_stack_trace",
+    "github_commit_localisation",
+    "linear_issue_creation",
+    "slack_summary_post"
+  ],
+  "collisions": [
+    {
+      "resolution": "Namespacing the four tools by server (mcp__sentry__, mcp__github__, mcp__linear__, mcp__slack__) is required; the corpus documents no exact clash between the four chosen servers, but the runner-ups do clash.",
+      "server_ids": [
+        "S0000",
+        "S0200",
+        "S0020",
+        "S0077"
+      ],
+      "tool": "issue_read / get_issue family (only names documented in the corpus: S0200 `issue_read`; S0096 and S0064 `get_issue`)"
+    }
+  ],
+  "env": [
+    {
+      "name": "SENTRY_AUTH_TOKEN",
+      "quote": "\"SENTRY_AUTH_TOKEN\": \"sntryu_...\"",
+      "server_id": "S0000"
+    },
+    {
+      "name": "SENTRY_HOST / SENTRY_URL (optional, self-hosted)",
+      "quote": "For self-hosted Sentry, set\n  `SENTRY_HOST` / `SENTRY_URL` (with",
+      "server_id": "S0000"
+    },
+    {
+      "name": "GITHUB_PERSONAL_ACCESS_TOKEN",
+      "quote": "\"GITHUB_PERSONAL_ACCESS_TOKEN\": \"${input:github_token}\"",
+      "server_id": "S0200"
+    },
+    {
+      "name": "GITHUB_TOOLSETS (optional: trim the tool surface)",
+      "quote": "GITHUB_TOOLSETS=\"repos,issues,pull_requests,actions,code_security\" ./github-mcp-server",
+      "server_id": "S0200"
+    },
+    {
+      "name": "SLACK_MCP_TOKEN (optional: xoxp user token instead of OAuth login)",
+      "quote": "If you already have a user token (xoxp-...), skip the login and set SLACK_MCP_TOKEN in the client config instead.",
+      "server_id": "S0077"
+    },
+    {
+      "name": "SLACK_MCP_WRITE_CHANNELS (recommended: channels the agent may post in)",
+      "quote": "\"SLACK_MCP_WRITE_CHANNELS\": \"C0123456789\"",
+      "server_id": "S0077"
+    }
+  ],
+  "gaps": [],
+  "rejected": [
+    {
+      "capability": "sentry_spike_and_stack_trace",
+      "reason": "Its README enumerates the Sentry tools, including event/stack-trace reads, but it is a third-party rebuild and says of itself: \"This is a core subset of the Sentry API, not the whole surface:\"",
+      "server_id": "S0096"
+    },
+    {
+      "capability": "github_commit_localisation",
+      "reason": "It has the sharpest line-level tool (\"Line-level authorship with deduplicated commit metadata\") but needs a local checkout (`GIT_BASE_DIR`) and cannot search code, issues or PRs on GitHub.",
+      "server_id": "S0544"
+    },
+    {
+      "capability": "linear_issue_creation",
+      "reason": "The richest community Linear server (57 tools, multi-workspace) but it needs a personal API key: `install: pypi:adelaidasofia-linear-mcp (stdio) env: LINEAR_PAT`",
+      "server_id": "S0064"
+    },
+    {
+      "capability": "slack_summary_post",
+      "reason": "39 tools and OAuth, but the host must run the OAuth flow and write token files: \"This server is designed for host-orchestrated OAuth: the host writes per-workspace token files to disk and the server reads them.\"",
+      "server_id": "S0079"
+    }
+  ],
+  "selected": [
+    {
+      "covers": [
+        "sentry_spike_and_stack_trace"
+      ],
+      "evidence": [
+        {
+          "quote": "Works with sentry.io and self-hosted Sentry.",
+          "server_id": "S0000"
+        },
+        {
+          "quote": "Requires Node.js 22.15 or later.",
+          "server_id": "S0000"
+        },
+        {
+          "quote": "install: npm:@sentry/mcp-server (stdio) env: SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL; remote streamable-http: https://mcp.sentry.dev/mcp",
+          "server_id": "S0000"
+        }
+      ],
+      "server_id": "S0000",
+      "tools": [
+        "search_issues / event detail tools (not named in its corpus README; see caveat)"
+      ],
+      "why": "First-party server from Sentry, reachable as a remote HTTP endpoint or via npx, supports self-hosted instances, and documents its auth and limits."
+    },
+    {
+      "covers": [
+        "github_commit_localisation"
+      ],
+      "evidence": [
+        {
+          "quote": "The GitHub MCP Server connects AI tools directly to GitHub's platform.",
+          "server_id": "S0200"
+        },
+        {
+          "quote": "github-mcp-server --tools get_file_contents,issue_read,create_pull_request",
+          "server_id": "S0200"
+        }
+      ],
+      "server_id": "S0200",
+      "tools": [
+        "repos toolset (commits, file contents, code search)",
+        "pull_requests"
+      ],
+      "why": "Official server; toolsets can be trimmed to repos + pull_requests, it works against GitHub directly (Docker, Go build, or remote https://api.githubcopilot.com/mcp/), and it covers commit history, file contents and code search, which is what locating the offending commit needs."
+    },
+    {
+      "covers": [
+        "linear_issue_creation"
+      ],
+      "evidence": [
+        {
+          "quote": "Find and manage issues, projects, and documents in your Linear workspace.",
+          "server_id": "S0020"
+        },
+        {
+          "quote": "remote streamable-http: https://mcp.linear.app/mcp; remote streamable-http: https://mcp.linear.app/mcp/readonly",
+          "server_id": "S0020"
+        }
+      ],
+      "server_id": "S0020",
+      "tools": [
+        "issues, projects, documents (per description)"
+      ],
+      "why": "First-party Linear server, remote over HTTP with the client's sign-in, nothing to install or store; a read-only variant is published at the same host."
+    },
+    {
+      "covers": [
+        "slack_summary_post"
+      ],
+      "evidence": [
+        {
+          "quote": "84 tools in 14 toolsets, all implemented locally against the Slack Web API. Nothing needs Slack's hosted MCP server.",
+          "server_id": "S0077"
+        },
+        {
+          "quote": "SLACK_MCP_TOOLSETS=messages,reading,search exposes only those toolsets",
+          "server_id": "S0077"
+        },
+        {
+          "quote": "Your workspace may require an admin to approve the app.",
+          "server_id": "S0077"
+        }
+      ],
+      "server_id": "S0077",
+      "tools": [
+        "slack_send_message",
+        "slack_read_channel",
+        "slack_search_messages"
+      ],
+      "why": "Local stdio, most complete documented Slack surface, trimmable to the messages toolset, safety guard on writes, OAuth login or an existing user token."
+    }
+  ],
+  "summary": "Smallest covering set: S0000 (Sentry) + S0200 (GitHub) + S0020 (Linear) + S0077 (Slack). Each step needs a different system, and no corpus server spans two of them; all four can run side by side (one Node/npm process, one GitHub process, one remote Linear endpoint, one Python/uvx Slack process)."
+}

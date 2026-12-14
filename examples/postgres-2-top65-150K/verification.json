@@ -1,0 +1,164 @@
+{
+  "passed": 22,
+  "total": 23,
+  "readme_only_verified": 16,
+  "collisions_confirmed": 0,
+  "checks": [
+    {
+      "kind": "server exists",
+      "server_id": "S0007",
+      "value": "S0007",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0007",
+      "value": "A drop-in replacement for the deprecated `@modelcontextprotocol/server-postgres`, but actually read-only.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0007",
+      "value": "1. Opens a **fresh connection** (no session state survives a call) and starts a `READ ONLY` transaction.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0007",
+      "value": "| `--max-rows` | `1000` | Rows returned per call. Extra rows are cut off with a note. |",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0007",
+      "value": "| `--timeout` | `30s` | Time limit per call. |",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0007",
+      "value": "| `explain` | `sql`, `analyze?` | Query plan. `analyze` needs `--allow-explain-analyze`. |",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0007",
+      "value": "The [bypass suite](bypass_test.go) runs every known payload against a real database and checks a canary table after each one:",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0007",
+      "value": "query",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0007",
+      "value": "explain",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0017",
+      "value": "S0017",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0017",
+      "value": "**An MCP server confined to one folder.**",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0017",
+      "value": "emperor-folder serve --root ~/notes --writable # also write, edit and move",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0017",
+      "value": "| `--root [NAME=]DIR` | (required) | A folder the server can see.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0017",
+      "value": "The server starts read-only:",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0017",
+      "value": "Path and bytes written. Creates parent directories.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0017",
+      "value": "It does not check-then-open.",
+      "ok": false
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0017",
+      "value": "write",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0017",
+      "value": "FOLDER_WRITABLE",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0017",
+      "value": "Also set by the environment variable `FOLDER_WRITABLE`: `true`, `1` or `yes` (also `on`) turn it on",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0007",
+      "value": "DATABASE_URL",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0007",
+      "value": "\"args\": [\"-y\", \"postgres-mcp-safe\", \"postgresql://localhost/mydb\"]",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0037",
+      "value": "S0037",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0048",
+      "value": "S0048",
+      "ok": true
+    }
+  ]
+}

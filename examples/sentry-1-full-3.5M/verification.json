@@ -1,0 +1,205 @@
+{
+  "passed": 25,
+  "total": 30,
+  "readme_only_verified": 7,
+  "collisions_confirmed": 0,
+  "checks": [
+    {
+      "kind": "server exists",
+      "server_id": "S0000",
+      "value": "S0000",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0000",
+      "value": "MCP server for Sentry - error monitoring, issue tracking, and debugging for AI assistants",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0000",
+      "value": "remote streamable-http: https://mcp.sentry.dev/mcp",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0200",
+      "value": "S0200",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0200",
+      "value": "Repository Management: Browse and query code, search files, analyze commits, and understand project structure across any repository you have access to.",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0020",
+      "value": "S0020",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0020",
+      "value": "Find and manage issues, projects, and documents in your Linear workspace.",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0020",
+      "value": "remote streamable-http: https://mcp.linear.app/mcp",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0120",
+      "value": "S0120",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0120",
+      "value": "MCP server for Slack \u2014 read/write messages, manage threads, and react to messages.",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0120",
+      "value": "Post a new message to a channel",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "tool named in README",
+      "server_id": "S0120",
+      "value": "slack_post_message",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0000",
+      "value": "SENTRY_AUTH_TOKEN",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0000",
+      "value": "env: SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0000",
+      "value": "SENTRY_HOST",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0000",
+      "value": "For self-hosted Sentry, set `SENTRY_HOST` / `SENTRY_URL`",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0000",
+      "value": "SENTRY_URL",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0000",
+      "value": "For self-hosted Sentry, set `SENTRY_HOST` / `SENTRY_URL`",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0200",
+      "value": "GITHUB_PERSONAL_ACCESS_TOKEN",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0200",
+      "value": "by setting `GITHUB_PERSONAL_ACCESS_TOKEN` instead (it takes precedence over OAuth)",
+      "ok": true,
+      "source": "readme"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0120",
+      "value": "SLACK_BOT_TOKEN",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0120",
+      "value": "The two write tools need the `chat:write` scope in token mode.",
+      "ok": false
+    },
+    {
+      "kind": "collision tool named",
+      "server_id": "S0000",
+      "value": "search_issues / get_issue",
+      "ok": false
+    },
+    {
+      "kind": "collision tool named",
+      "server_id": "S0200",
+      "value": "search_issues / get_issue",
+      "ok": false
+    },
+    {
+      "kind": "collision tool named",
+      "server_id": "S0120",
+      "value": "search_issues / get_issue",
+      "ok": false
+    },
+    {
+      "kind": "collision tool named",
+      "server_id": "S0120",
+      "value": "slack_post_message / slack_get_channel_history",
+      "ok": false
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0096",
+      "value": "S0096",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0199",
+      "value": "S0199",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0088",
+      "value": "S0088",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0055",
+      "value": "S0055",
+      "ok": true
+    }
+  ]
+}

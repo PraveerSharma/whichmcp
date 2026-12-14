@@ -1,0 +1,32 @@
+{
+  "usage": {
+    "completion_tokens": 27314,
+    "prompt_tokens": 2029243,
+    "total_tokens": 2056557,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 24195,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 256,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "seconds": 391.6,
+  "ttft": 356.60899806022644,
+  "focus": "postgres database sql",
+  "servers": 951,
+  "with_readme": 650,
+  "registry_servers": 90032,
+  "bm25_matches": 951,
+  "candidates_in_prompt": 951,
+  "candidates_with_full_readme": 650,
+  "est_tokens": 1953244,
+  "budget": 3400000
+}

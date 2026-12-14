@@ -1,0 +1,148 @@
+{
+  "capabilities": [
+    "Read a Sentry issue/event and its stack trace when an error spikes",
+    "Find the GitHub commit/PR that introduced the error",
+    "Open a Linear issue containing the stack trace",
+    "Post a summary to Slack"
+  ],
+  "collisions": [],
+  "env": [
+    {
+      "name": "SENTRY_AUTH_TOKEN",
+      "note": "required by S0000 (also named by S0004, S0032, S0011, S1329)",
+      "quote": "env: SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL",
+      "required": true,
+      "server_id": "S0000"
+    },
+    {
+      "name": "SENTRY_HOST",
+      "note": "only if you self-host Sentry",
+      "quote": "SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL",
+      "required": false,
+      "server_id": "S0000"
+    },
+    {
+      "name": "SENTRY_URL",
+      "note": "only if you self-host Sentry",
+      "quote": "SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL",
+      "required": false,
+      "server_id": "S0000"
+    },
+    {
+      "name": "SLACK_BOT_TOKEN",
+      "note": "bot token needed to post the summary",
+      "quote": "env: SLACK_BOT_TOKEN, ENABLED_TOOLGROUPS",
+      "required": true,
+      "server_id": "S0120"
+    },
+    {
+      "name": "ENABLED_TOOLGROUPS",
+      "note": "optional tool allow-list, not a credential",
+      "quote": "env: SLACK_BOT_TOKEN, ENABLED_TOOLGROUPS",
+      "required": false,
+      "server_id": "S0120"
+    }
+  ],
+  "gaps": [
+    "No server in the corpus links a Sentry stack trace to a specific commit: S0000 only reads Sentry, S0200 only reads GitHub, so the agent must chain them itself.",
+    "No server exposes documented tool names at all - every entry in the corpus is a stub with title/description/install only, so tool-level wiring cannot be verified.",
+    "Linear (S0020) and GitHub (S0200) require OAuth sign-in against their hosted endpoints; the corpus lists no env var for either, so those credentials are not quotable from a README."
+  ],
+  "rejected": [
+    {
+      "capability": "Sentry error + stack trace",
+      "reason": "Its entry documents concrete Sentry tools, but it is remote-only with no documented env var or local install, and nothing in the corpus shows maintenance; the vendor's own server also offers a stdio npm install with an explicit token.",
+      "server_id": "S0051"
+    },
+    {
+      "capability": "GitHub commit lookup",
+      "reason": "Unofficial and needs a PAT; the official server offers a hosted OAuth endpoint as well as a container, and is the upstream project.",
+      "server_id": "S0211"
+    },
+    {
+      "capability": "Linear ticket creation",
+      "reason": "More tools claimed (57), but requires LINEAR_PAT and is a single-maintainer PyPI package; the official hosted Linear server needs no token handling in the agent.",
+      "server_id": "S0064"
+    },
+    {
+      "capability": "Slack summary post",
+      "reason": "Simple bot-token Slack wrapper with post capability, but it lists no env vars and no toolgroups, while S0120 documents both an env surface and toolgroup gating.",
+      "server_id": "S0023"
+    }
+  ],
+  "selected": [
+    {
+      "covers": [
+        "Read Sentry issues/events and their stack traces"
+      ],
+      "evidence": [
+        {
+          "quote": "MCP server for Sentry - error monitoring, issue tracking, and debugging for AI assistants",
+          "server_id": "S0000"
+        },
+        {
+          "quote": "install: npm:@sentry/mcp-server (stdio) env: SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL; remote streamable-http: https://mcp.sentry.dev/mcp",
+          "server_id": "S0000"
+        }
+      ],
+      "server_id": "S0000",
+      "tools": [],
+      "why": "The only Sentry server published by Sentry itself (getsentry), and the only one offering both a local stdio install and a hosted streamable-http endpoint, so it fits either deployment. Its tools are empty because the corpus has no README for it - the description is all that is documented."
+    },
+    {
+      "covers": [
+        "Locate the commit behind the error on GitHub"
+      ],
+      "evidence": [
+        {
+          "quote": "Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.",
+          "server_id": "S0200"
+        },
+        {
+          "quote": "install: oci:ghcr.io/github/github-mcp-server:2.3.0 (stdio); remote streamable-http: https://api.githubcopilot.com/mcp/",
+          "server_id": "S0200"
+        }
+      ],
+      "server_id": "S0200",
+      "tools": [],
+      "why": "Official GitHub server, available both as a self-hosted container and as a hosted endpoint, which keeps the auth burden lowest. Tools are empty: no README in the corpus names any."
+    },
+    {
+      "covers": [
+        "Open a Linear issue containing the stack trace"
+      ],
+      "evidence": [
+        {
+          "quote": "Find and manage issues, projects, and documents in your Linear workspace.",
+          "server_id": "S0020"
+        },
+        {
+          "quote": "install: remote streamable-http: https://mcp.linear.app/mcp; remote streamable-http: https://mcp.linear.app/mcp/readonly",
+          "server_id": "S0020"
+        }
+      ],
+      "server_id": "S0020",
+      "tools": [],
+      "why": "Official Linear hosted server with a read-only variant; OAuth means no API key to paste. Tools are empty because the corpus has no README for it."
+    },
+    {
+      "covers": [
+        "Post the summary into Slack"
+      ],
+      "evidence": [
+        {
+          "quote": "MCP server for Slack \u2014 read/write messages, manage threads, and react to messages.",
+          "server_id": "S0120"
+        },
+        {
+          "quote": "install: npm:slack-workspace-mcp-server (stdio) env: SLACK_BOT_TOKEN, ENABLED_TOOLGROUPS",
+          "server_id": "S0120"
+        }
+      ],
+      "server_id": "S0120",
+      "tools": [],
+      "why": "Explicitly read/write (it can post, unlike the read-only Slack servers) and it gates tools by toolgroup, which keeps the context small. Tools are empty: no README is present in the corpus."
+    }
+  ],
+  "summary": "Four servers, one per step: S0000 (Sentry) -> S0200 (GitHub) -> S0020 (Linear) -> S0120 (Slack). No single corpus server spans all four, and no tool-name collisions can be confirmed because not one entry ships a README with tool names - all are stubs carrying only a title, description and install metadata. The one real overlap is the SENTRY_AUTH_TOKEN credential name, shared by S0000, S0004, S0032, S0011 and S1329; if you ever switch Sentry servers the same token keeps working, but the surrounding env names do not. Transport is compatible: three servers run stdio or hosted HTTP alongside a single Slack stdio server, so a client that supports both transports can host the whole set. The weakest link is step 2: the stack trace is plain text, so commit identification depends on the agent's own code-search reasoning over GitHub, and if the error is a browser-side minified trace you would additionally need a source-map server such as S0069 (io.github.MasonChow/source-map-parser-mcp)."
+}

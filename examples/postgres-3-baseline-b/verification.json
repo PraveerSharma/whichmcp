@@ -1,0 +1,82 @@
+{
+  "passed": 11,
+  "total": 11,
+  "readme_only_verified": 0,
+  "collisions_confirmed": 0,
+  "checks": [
+    {
+      "kind": "env var named",
+      "server_id": "S0034",
+      "value": "POSTGRES_HOST",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0034",
+      "value": "npm:@database-mcp/postgres (stdio) env: POSTGRES_HOST, POSTGRES_USER, POSTGRES_PASSWORD, POSTGRES_DATABASE",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0034",
+      "value": "POSTGRES_USER",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0034",
+      "value": "npm:@database-mcp/postgres (stdio) env: POSTGRES_HOST, POSTGRES_USER, POSTGRES_PASSWORD, POSTGRES_DATABASE",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0034",
+      "value": "POSTGRES_PASSWORD",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0034",
+      "value": "npm:@database-mcp/postgres (stdio) env: POSTGRES_HOST, POSTGRES_USER, POSTGRES_PASSWORD, POSTGRES_DATABASE",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0034",
+      "value": "POSTGRES_DATABASE",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0034",
+      "value": "npm:@database-mcp/postgres (stdio) env: POSTGRES_HOST, POSTGRES_USER, POSTGRES_PASSWORD, POSTGRES_DATABASE",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0067",
+      "value": "S0067",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0010",
+      "value": "S0010",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0642",
+      "value": "S0642",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+[
+ {
+  "id": "S0000",
+  "name": "io.github.pascalallen/pgmcp",
+  "readme": true
+ },
+ {
+  "id": "S0001",
+  "name": "io.github.ofershap/postgres",
+  "readme": true
+ },
+ {
+  "id": "S0002",
+  "name": "io.github.IMALI-DEFI/imali-commander",
+  "readme": true
+ },
+ {
+  "id": "S0003",
+  "name": "io.github.gouranshul/pg-perf-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0004",
+  "name": "capital.hove/read-only-local-postgres-mcp-server",
+  "readme": true
+ },
+ {
+  "id": "S0005",
+  "name": "io.github.sezzlee/xml",
+  "readme": true
+ },
+ {
+  "id": "S0006",
+  "name": "io.github.luckyjackluo/cairn",
+  "readme": true
+ },
+ {
+  "id": "S0007",
+  "name": "io.github.Poudel0/postgres-mcp-safe",
+  "readme": true
+ },
+ {
+  "id": "S0008",
+  "name": "io.github.Nithish1206/SqlServerMcp",
+  "readme": true
+ },
+ {
+  "id": "S0009",
+  "name": "io.github.agentic-eng/a2db",
+  "readme": true
+ },
+ {
+  "id": "S0010",
+  "name": "io.github.tombaldwin/pgman",
+  "readme": true
+ },
+ {
+  "id": "S0011",
+  "name": "io.github.jpka/sw-postgres-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0012",
+  "name": "io.github.danielarif26/freerdc",
+  "readme": true
+ },
+ {
+  "id": "S0013",
+  "name": "io.github.sezzlee/postgres",
+  "readme": true
+ },
+ {
+  "id": "S0014",
+  "name": "io.github.GLips/Figma-Context-MCP",
+  "readme": true
+ },
+ {
+  "id": "S0015",
+  "name": "io.github.jacob-adm/suite-gate",
+  "readme": true
+ },
+ {
+  "id": "S0016",
+  "name": "com.wizelens/mcp",
+  "readme": true
+ },
+ {
+  "id": "S0017",
+  "name": "io.github.yarenty/emperor-folder",
+  "readme": true
+ },
+ {
+  "id": "S0018",
+  "name": "io.github.naoanao/safe-agent-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0019",
+  "name": "com.querymoat/querymoat",
+  "readme": true
+ },
+ {
+  "id": "S0020",
+  "name": "app.deviceshelf/deviceshelf-server",
+  "readme": false
+ },
+ {
+  "id": "S0021",
+  "name": "io.github.SamuelDharshi/proofmark-notes",
+  "readme": true
+ },
+ {
+  "id": "S0022",
+  "name": "io.github.edelciomolina/postgres-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0023",
+  "name": "io.github.Michael-WhiteCapData/tablebridge-mcp",
+  "readme": false
+ },
+ {
+  "id": "S0024",
+  "name": "io.github.jakubro/folio",
+  "readme": true
+ },
+ {
+  "id": "S0025",
+  "name": "com.xcreener/xcreener-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0026",
+  "name": "io.github.startekenterprises-ai/agent-commons",
+  "readme": true
+ },
+ {
+  "id": "S0027",
+  "name": "io.github.SamuelDharshi/proofmark-files",
+  "readme": true
+ },
+ {
+  "id": "S0028",
+  "name": "io.github.mdzip-project/mcp-server",
+  "readme": true
+ },
+ {
+  "id": "S0029",
+  "name": "com.renzojohnson/bigquery-mcp",
+  "readme": false
+ },
+ {
+  "id": "S0030",
+  "name": "io.github.AIops-tools/postgres-aiops",
+  "readme": true
+ },
+ {
+  "id": "S0031",
+  "name": "io.github.arzharch/pgops-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0032",
+  "name": "io.github.verygoodplugins/mcp-local-wp",
+  "readme": true
+ },
+ {
+  "id": "S0033",
+  "name": "io.github.sparta2025/postgres-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0034",
+  "name": "io.github.arifulislamat/database-mcp-postgres",
+  "readme": true
+ },
+ {
+  "id": "S0035",
+  "name": "io.github.GillMacedo/slowplan",
+  "readme": true
+ },
+ {
+  "id": "S0036",
+  "name": "io.usefulapi/increase",
+  "readme": true
+ },
+ {
+  "id": "S0037",
+  "name": "io.github.YawLabs/postgres-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0038",
+  "name": "com.offensive360/o360-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0039",
+  "name": "io.github.st412m/everkeep",
+  "readme": true
+ },
+ {
+  "id": "S0040",
+  "name": "io.github.bomly-dev/bomly-cli",
+  "readme": true
+ },
+ {
+  "id": "S0041",
+  "name": "io.github.contextflo/postgres-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0042",
+  "name": "io.github.ofershap/sqlite",
+  "readme": true
+ },
+ {
+  "id": "S0043",
+  "name": "io.github.CloudCorpRecords/healthfolder",
+  "readme": true
+ },
+ {
+  "id": "S0044",
+  "name": "io.github.shadow-dba/mssql-dba-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0045",
+  "name": "io.github.alaev-dev/pg-doctor",
+  "readme": true
+ },
+ {
+  "id": "S0046",
+  "name": "io.github.spencerpauly/querybear",
+  "readme": false
+ },
+ {
+  "id": "S0047",
+  "name": "com.foreverworks/notion",
+  "readme": true
+ },
+ {
+  "id": "S0048",
+  "name": "io.github.CloudCorpRecords/fileport",
+  "readme": true
+ },
+ {
+  "id": "S0049",
+  "name": "io.github.bahadryalcn/bykit",
+  "readme": true
+ },
+ {
+  "id": "S0050",
+  "name": "io.github.ranjian/mcp-mysql",
+  "readme": true
+ },
+ {
+  "id": "S0051",
+  "name": "io.usefulapi/clickhouse",
+  "readme": true
+ },
+ {
+  "id": "S0052",
+  "name": "io.github.a-lafon/postgres-dba-mcp",
+  "readme": true
+ },
+ {
+  "id": "S0053",
+  "name": "io.github.BoxBoxmari/my-pi",
+  "readme": true
+ },
+ {
+  "id": "S0054",
+  "name": "io.github.B0yko/pgwarden",
+  "readme": true
+ },
+ {
+  "id": "S0055",
+  "name": "io.github.Shan-Zhu/shuck-file",
+  "readme": true
+ },
+ {
+  "id": "S0056",
+  "name": "io.github.infoinlet-marketplace/mcp-postgres-nl-query",
+  "readme": false
+ },
+ {
+  "id": "S0057",
+  "name": "io.github.getlarkwright/computer-vitals",
+  "readme": true
+ },
+ {
+  "id": "S0058",
+  "name": "io.github.rowstile/rowstile",
+  "readme": true
+ },
+ {
+  "id": "S0059",
+  "name": "io.github.KeibiSoft/keibidrop",
+  "readme": true
+ },
+ {
+  "id": "S0060",
+  "name": "io.github.alexander-ae/anathem",
+  "readme": false
+ },
+ {
+  "id": "S0061",
+  "name": "io.github.vitalio-sh/thunderbird-cli",
+  "readme": false
+ },
+ {
+  "id": "S0062",
+  "name": "io.github.markdown-pipeline/mdpipeline",
+  "readme": true
+ },
+ {
+  "id": "S0063",
+  "name": "io.github.BLantelme/gfo-mcp",
+  "readme": false
+ },
+ {
+  "id": "S0064",
+  "name": "io.github.mbentham/sqlaugur",
+  "readme": false
+ }
+]

@@ -1,0 +1,121 @@
+{
+  "capabilities": [
+    "Run read-only SQL against a production Postgres",
+    "Cap rows returned per call",
+    "Cap wall time per call (query timeout)",
+    "Run EXPLAIN (optionally ANALYZE) on a slow statement",
+    "Write findings as Markdown into exactly one local folder"
+  ],
+  "collisions": [],
+  "env": [
+    {
+      "name": "FOLDER_WRITABLE",
+      "note": "optional; turns on the write/edit/move tools",
+      "quote": "Also set by the environment variable `FOLDER_WRITABLE`: `true`, `1` or `yes` (also `on`) turn it on",
+      "required": false,
+      "server_id": "S0017"
+    },
+    {
+      "name": "DATABASE_URL",
+      "note": "not an env var in this server's README: the Postgres connection string is a command-line argument, and the role it names is the real access control",
+      "quote": "\"args\": [\"-y\", \"postgres-mcp-safe\", \"postgresql://localhost/mydb\"]",
+      "required": true,
+      "server_id": "S0007"
+    }
+  ],
+  "gaps": [
+    "No server in the corpus combines production-Postgres access with general-purpose file writing: the Postgres servers have no file tools, and the file servers have no database tools. Two servers are needed, and the Markdown findings file is written by the agent through the file server.",
+    "None of the Postgres servers ships a Markdown-report tool. The closest thing is S0041 (contextflo), which appends table notes to its own `.contextflo/context.md` via `add_table_context`; that is not a general findings file, so it is not counted as covering step 5."
+  ],
+  "rejected": [
+    {
+      "capability": "Read-only Postgres SQL + row limit + timeout + EXPLAIN",
+      "reason": "Broader DBA coverage (pg_top_queries, pg_index_advisor), but a much larger 20+ tool surface, several environment knobs (ALLOW_WRITES, POSTGRES_MAX_RESULT_BYTES, POSTGRES_QUERY_DEADLINE_MS) and its own long list of statements it must refuse; S0007 gets the same guarantees from Postgres itself with four tools and two flags.",
+      "server_id": "S0037"
+    },
+    {
+      "capability": "Write findings into one folder",
+      "reason": "Same sandbox shape and 14 file tools, but it offers write_file by default with no read-only default, and its confinement is a canonicalise-then-check on each path; S0017 opens the root once as a cap-std handle, which is the stronger answer to a path that changes between check and open.",
+      "server_id": "S0048"
+    }
+  ],
+  "selected": [
+    {
+      "covers": [
+        "Run read-only SQL against a production Postgres",
+        "Cap rows returned per call",
+        "Cap wall time per call (query timeout)",
+        "Run EXPLAIN (optionally ANALYZE) on a slow statement"
+      ],
+      "evidence": [
+        {
+          "quote": "A drop-in replacement for the deprecated `@modelcontextprotocol/server-postgres`, but actually read-only.",
+          "server_id": "S0007"
+        },
+        {
+          "quote": "1. Opens a **fresh connection** (no session state survives a call) and starts a `READ ONLY` transaction.",
+          "server_id": "S0007"
+        },
+        {
+          "quote": "| `--max-rows` | `1000` | Rows returned per call. Extra rows are cut off with a note. |",
+          "server_id": "S0007"
+        },
+        {
+          "quote": "| `--timeout` | `30s` | Time limit per call. |",
+          "server_id": "S0007"
+        },
+        {
+          "quote": "| `explain` | `sql`, `analyze?` | Query plan. `analyze` needs `--allow-explain-analyze`. |",
+          "server_id": "S0007"
+        },
+        {
+          "quote": "The [bypass suite](bypass_test.go) runs every known payload against a real database and checks a canary table after each one:",
+          "server_id": "S0007"
+        }
+      ],
+      "server_id": "S0007",
+      "tools": [
+        "query",
+        "explain"
+      ],
+      "why": "Strictly read-only is enforced by Postgres (fresh connection, READ ONLY transaction, one protocol-level statement) rather than by a SQL parser, and the repo ships a bypass suite with a canary table. Row cap and per-call timeout are first-class flags, and `explain` covers slow-query plans. Four tools, one required argument (the URL), stdio transport. Caveat: connect as a least-privileged role - the README warns that a superuser can defeat the transaction, and refuses superusers unless `--allow-superuser`."
+    },
+    {
+      "covers": [
+        "Write findings as Markdown into exactly one local folder"
+      ],
+      "evidence": [
+        {
+          "quote": "**An MCP server confined to one folder.**",
+          "server_id": "S0017"
+        },
+        {
+          "quote": "emperor-folder serve --root ~/notes --writable # also write, edit and move",
+          "server_id": "S0017"
+        },
+        {
+          "quote": "| `--root [NAME=]DIR` | (required) | A folder the server can see.",
+          "server_id": "S0017"
+        },
+        {
+          "quote": "The server starts read-only:",
+          "server_id": "S0017"
+        },
+        {
+          "quote": "Path and bytes written. Creates parent directories.",
+          "server_id": "S0017"
+        },
+        {
+          "quote": "It does not check-then-open.",
+          "server_id": "S0017"
+        }
+      ],
+      "server_id": "S0017",
+      "tools": [
+        "write"
+      ],
+      "why": "The only file server that is confined to one root by construction (cap-std directory handle, no absolute-path open) and is read-only until the operator opts in. `write` with mode `create`/`overwrite`/`append` is exactly what saving a findings.md needs, and `--root` limits it to one folder. Runs over stdio with `serve --stdio`, which is what a coding agent spawns."
+    }
+  ],
+  "summary": "Two servers, no overlap: S0007 (postgres-mcp-safe) for the strictly read-only Postgres side with --max-rows, --timeout and an explain tool, and S0017 (emperor-folder) to write the findings Markdown inside one folder. Checked together: tool names do not collide (S0007 exposes query, explain, list_tables, describe_table; S0017 exposes list, read, search, stat, write, edit, move), neither can replace the other, and the only conflicting requirement is operational - S0007 must be pointed at a non-superuser read-only role, while S0017 must be started with --writable plus a single --root or it will refuse the write."
+}

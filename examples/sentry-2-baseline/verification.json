@@ -1,0 +1,182 @@
+{
+  "passed": 26,
+  "total": 26,
+  "readme_only_verified": 0,
+  "collisions_confirmed": 0,
+  "checks": [
+    {
+      "kind": "server exists",
+      "server_id": "S0000",
+      "value": "S0000",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0000",
+      "value": "MCP server for Sentry - error monitoring, issue tracking, and debugging for AI assistants",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0000",
+      "value": "install: npm:@sentry/mcp-server (stdio) env: SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL; remote streamable-http: https://mcp.sentry.dev/mcp",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0200",
+      "value": "S0200",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0200",
+      "value": "Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0200",
+      "value": "install: oci:ghcr.io/github/github-mcp-server:2.3.0 (stdio); remote streamable-http: https://api.githubcopilot.com/mcp/",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0020",
+      "value": "S0020",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0020",
+      "value": "Find and manage issues, projects, and documents in your Linear workspace.",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0020",
+      "value": "install: remote streamable-http: https://mcp.linear.app/mcp; remote streamable-http: https://mcp.linear.app/mcp/readonly",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "server exists",
+      "server_id": "S0120",
+      "value": "S0120",
+      "ok": true
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0120",
+      "value": "MCP server for Slack \u2014 read/write messages, manage threads, and react to messages.",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "quote",
+      "server_id": "S0120",
+      "value": "install: npm:slack-workspace-mcp-server (stdio) env: SLACK_BOT_TOKEN, ENABLED_TOOLGROUPS",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0000",
+      "value": "SENTRY_AUTH_TOKEN",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0000",
+      "value": "env: SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0000",
+      "value": "SENTRY_HOST",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0000",
+      "value": "SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0000",
+      "value": "SENTRY_URL",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0000",
+      "value": "SENTRY_AUTH_TOKEN, SENTRY_HOST, SENTRY_URL",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0120",
+      "value": "SLACK_BOT_TOKEN",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0120",
+      "value": "env: SLACK_BOT_TOKEN, ENABLED_TOOLGROUPS",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env var named",
+      "server_id": "S0120",
+      "value": "ENABLED_TOOLGROUPS",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "env quote",
+      "server_id": "S0120",
+      "value": "env: SLACK_BOT_TOKEN, ENABLED_TOOLGROUPS",
+      "ok": true,
+      "source": "header"
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0051",
+      "value": "S0051",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0211",
+      "value": "S0211",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0064",
+      "value": "S0064",
+      "ok": true
+    },
+    {
+      "kind": "rejected server exists",
+      "server_id": "S0023",
+      "value": "S0023",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "mode": "savant",
+  "servers": 2127,
+  "with_readme": 1252,
+  "est_tokens": 3399964,
+  "registry_servers": 90032,
+  "bm25_matches": 7280,
+  "prompt_tokens": 3526675,
+  "seconds": 331.9,
+  "usage": {
+    "completion_tokens": 12200,
+    "prompt_tokens": 3526675,
+    "total_tokens": 3538875,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 10704,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "ttft": 309.06042075157166,
+  "task": "When a Sentry error spikes, find the commit that caused it on GitHub, open a Linear ticket with the stack trace, and post a summary in Slack."
+}

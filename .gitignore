@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+data/corpus.jsonl
+data/corpus_stats.json
+data/registry_raw.json
+runs/*
+!runs/.gitkeep
+data/readme_cache.json
+data/readme_cache/
+data/registry_raw.json.gz
+.pytest_cache/
+.DS_Store
